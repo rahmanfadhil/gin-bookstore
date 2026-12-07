@@ -1,3 +1,5 @@
+// First day setup by Pramod - 7 Dec 2026
+
 package main
 
 import (
