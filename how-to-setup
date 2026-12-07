@@ -1,0 +1,74 @@
+# ==========================================
+# STEP 1: FORK (In Browser)
+# Go to: https://github.com/rahmanfadhil/gin-bookstore
+# Click "Fork" button -> Click "Create fork"
+# Now you have your own copy:
+# https://github.com/thisispramod/gin-bookstore
+# ==========================================
+
+# ==========================================
+# STEP 2: CLONE (Bring Your Fork To Laptop)
+# ==========================================
+git clone https://github.com/thisispramod/gin-bookstore.git
+
+# Go inside that folder
+cd gin-bookstore
+
+# ==========================================
+# STEP 3: CHECK / CREATE BRANCH
+# ==========================================
+# Check which branch you are on
+git branch
+
+# Create a new branch and go to it
+git checkout -b feature/pramod-first
+
+# If branch already exists, only go to it
+git checkout feature/pramod-first
+
+# ==========================================
+# STEP 4: AFTER WORK, CHECK CHANGES
+# ==========================================
+# See what you changed
+git status
+
+# Add all files
+git add .
+
+# Save it with a message
+git commit -m "feat: first day setup by Pramod"
+
+# ==========================================
+# STEP 5: PUSH (Send From Laptop To GitHub)
+# ==========================================
+# First time push
+git push origin feature/pramod-first
+
+# If you get "Permission denied to rahmanfadhil",
+# it means the URL is wrong, fix it like this:
+git remote -v
+git remote set-url origin https://github.com/thisispramod/gin-bookstore.git
+git remote -v
+
+# ==========================================
+# STEP 6: IF 403 ERROR - TOKEN FIX
+# ==========================================
+# Remove old saved password
+printf "protocol=https\nhost=【entity-github¦canonical_name=GitHub】.com\n" | git credential reject
+
+# Push directly with Token (Put your ghp_ Token)
+git push https://thisispramod:YOUR_TOKEN@github.com/thisispramod/gin-bookstore.git feature/pramod-first
+
+# How to create Token?
+# Browser: https://github.com/settings/tokens
+# Generate new token (classic) -> Note: pramod-laptop
+# Tick: Only "repo" checkbox
+# Generate token -> Copy the ghp_ key
+# ==========================================
+
+# ==========================================
+# STEP 7: PULL REQUEST (In Browser)
+# Go to: https://【entity-github¦canonical_name=GitHub】.com/thisispramod/gin-bookstore
+# You will see Yellow button: "Compare & pull request"
+# Click it -> Write Title -> Click "Create pull request"
+# ==========================================
